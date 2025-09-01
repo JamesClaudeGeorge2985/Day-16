@@ -12,10 +12,9 @@
 
     <!-- Grade Checker Section -->
     <div class="grade-checker">
-    <h2>Grade Checker</h2>
-    <input type="number" id="score" placeholder="Enter your score (0-100)">
-    <button onclick="checkGrade()">Check Grade</button>
-    <p id="gradeResult"></p>
+      <input type="number" id="score" placeholder="Enter your score (0-100)">
+      <button onclick="checkGrade()">Check Grade</button>
+      <p id="gradeResult"></p>
     </div>
 
     <div class="buttons">
@@ -80,12 +79,12 @@
         gradeText = "Please enter a score.";
       } else {
         score = Number(score);
-        if (score >= 90) gradeText = "Grade: A 🎉";
-        else if (score >= 80) gradeText = "Grade: B 👍";
-        else if (score >= 70) gradeText = "Grade: C 🙂";
-        else if (score >= 60) gradeText = "Grade: D 😐";
-        else if (score >= 50) gradeText = "Grade: E 😕";
-        else gradeText = "Grade: F ❌";
+        if (score >= 90) gradeText = "Grade: A";
+        else if (score >= 80) gradeText = "Grade: B";
+        else if (score >= 70) gradeText = "Grade: C";
+        else if (score >= 60) gradeText = "Grade: D";
+        else if (score >= 50) gradeText = "Grade: E";
+        else gradeText = "Grade: F";
       }
       document.getElementById("gradeResult").innerText = gradeText;
     }
